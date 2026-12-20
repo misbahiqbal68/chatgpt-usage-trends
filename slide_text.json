@@ -1,0 +1,12 @@
+{
+  "_note": "The mission asks you to pick the team and write the headline and the call yourself. Replace each DRAFT, then run: python make_slide.py",
+  "team": "DRAFT: A startup's product team choosing which AI feature to build next",
+  "headline": "DRAFT: People use ChatGPT less and less for writing: it fell from 34% to 21% of messages in two years, while information, images and self-expression grew",
+  "points": [
+    "DRAFT: Writing fell 12 points and technical help 8, while seeking information, images and self-expression all grew.",
+    "DRAFT: Practical guidance has led writing since 2025, but it has slipped from its April 2026 peak of 33%.",
+    "DRAFT: Work-related use fell from about half of messages to under a third."
+  ],
+  "action": "DRAFT: Build an advice-and-how-to feature before another writing tool, and recheck the guidance trend each quarter.",
+  "caveat": "These are shares of messages from personal accounts, not totals: a falling share can still mean more messages if overall use grew."
+}

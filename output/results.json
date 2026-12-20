@@ -1,0 +1,124 @@
+{
+  "checks": {
+    "months": 27,
+    "first": "2024-07",
+    "last": "2026-09",
+    "topic_sum_min": 99.9,
+    "topic_sum_max": 100.10000000000001,
+    "work_sum_min": 100.0,
+    "work_sum_max": 100.0
+  },
+  "changes": [
+    {
+      "topic": "Work-related",
+      "column": "work_related_pct",
+      "first_3_months_avg": 48.87,
+      "last_3_months_avg": 30.67,
+      "change_points": -18.2,
+      "relative_change_pct": -37.2,
+      "beyond_noise": true,
+      "peak": {
+        "month": "2024-07",
+        "value": 51.6
+      }
+    },
+    {
+      "topic": "Writing",
+      "column": "writing_pct",
+      "first_3_months_avg": 33.57,
+      "last_3_months_avg": 21.2,
+      "change_points": -12.37,
+      "relative_change_pct": -36.8,
+      "beyond_noise": true,
+      "peak": {
+        "month": "2024-07",
+        "value": 34.1
+      }
+    },
+    {
+      "topic": "Technical help",
+      "column": "technical_help_pct",
+      "first_3_months_avg": 12.53,
+      "last_3_months_avg": 4.3,
+      "change_points": -8.23,
+      "relative_change_pct": -65.7,
+      "beyond_noise": true,
+      "peak": {
+        "month": "2024-07",
+        "value": 13.5
+      }
+    },
+    {
+      "topic": "Multimedia",
+      "column": "multimedia_pct",
+      "first_3_months_avg": 2.63,
+      "last_3_months_avg": 8.33,
+      "change_points": 5.7,
+      "relative_change_pct": 216.5,
+      "beyond_noise": true,
+      "peak": {
+        "month": "2025-04",
+        "value": 9.4
+      }
+    },
+    {
+      "topic": "Self-expression",
+      "column": "self_expression_pct",
+      "first_3_months_avg": 4.3,
+      "last_3_months_avg": 9.17,
+      "change_points": 4.87,
+      "relative_change_pct": 113.2,
+      "beyond_noise": true,
+      "peak": {
+        "month": "2025-07",
+        "value": 10.0
+      }
+    },
+    {
+      "topic": "Other / unknown",
+      "column": "other_unknown_pct",
+      "first_3_months_avg": 3.6,
+      "last_3_months_avg": 7.47,
+      "change_points": 3.87,
+      "relative_change_pct": 107.4,
+      "beyond_noise": true,
+      "peak": {
+        "month": "2026-09",
+        "value": 8.1
+      }
+    },
+    {
+      "topic": "Seeking information",
+      "column": "seeking_information_pct",
+      "first_3_months_avg": 16.63,
+      "last_3_months_avg": 20.13,
+      "change_points": 3.5,
+      "relative_change_pct": 21.0,
+      "beyond_noise": true,
+      "peak": {
+        "month": "2026-08",
+        "value": 20.7
+      }
+    },
+    {
+      "topic": "Practical guidance",
+      "column": "practical_guidance_pct",
+      "first_3_months_avg": 26.7,
+      "last_3_months_avg": 29.43,
+      "change_points": 2.73,
+      "relative_change_pct": 10.2,
+      "beyond_noise": true,
+      "peak": {
+        "month": "2026-04",
+        "value": 33.1
+      }
+    }
+  ],
+  "practical_overtakes_writing": {
+    "month": "2025-03",
+    "practical_guidance_pct": 28.4,
+    "writing_pct": 28.2
+  },
+  "practical_clear_lead_from": "2025-04",
+  "noise_threshold_points": 2.0
+}
